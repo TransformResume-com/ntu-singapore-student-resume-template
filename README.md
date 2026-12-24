@@ -10,6 +10,14 @@
 
 A one-page resume for university students applying for internships and graduate jobs. A single header line with name and contact, then education, academic project, internship, work, activities, skills and interests in a plain Arial-style layout.
 
+## Who this is for
+
+Students and graduates of NTU Singapore Student (NTU) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+NTU Singapore Student resume template, NTU Singapore Student resume, NTU Singapore Student CV, NTU resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
